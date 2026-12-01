@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta name="theme-color" content="#07090B" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%2307090B'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23D97757'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%2307090B'/%3E%3C/svg%3E" />
+    <title>@claude.skill.60 — Hub Oficial do Comando "CLAUDE"</title>
+  <meta name="description" content="Você comentou Claude e destravou o Hub oficial da série Claude em 60 segundos (@claude.skill.60). Prompts, skills e guias liberados em 1 clique." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="@claude.skill.60 — Hub Oficial do Comando CLAUDE" />
+  <meta property="og:description" content="Prompts, skills e guias da série Claude em 60 segundos prontos para copiar em 1 clique — sem cadastro obrigatório." />
+
+  <!-- Fonts: Cormorant Garamond (500/600 Editorial Serif) + Geist + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="assets/css/claude-ds.css?v=6" />
+
+  <style>
+    /* Figura 3 — Asimov Smoked Glass Minimalism + Figura 1 Editorial Serif */
+    html, body {
+      background-color: #07090B !important;
+      color: #F8FAFC;
+    }
+
+    .asimov-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        linear-gradient(135deg, rgba(217, 119, 87, 0.04) 0%, transparent 45%, rgba(255, 255, 255, 0.02) 100%),
+        radial-gradient(ellipse 65% 45% at 50% 0%, rgba(217, 119, 87, 0.045), transparent 65%),
+        #07090B;
+    }
+
+    /* Smoked Glass Surfaces */
+    .smoked-glass {
+      background: rgba(255, 255, 255, 0.025) !important;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08) !important;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+
+    /* Stacked Smoked-Glass Cards: high-density smoked tint so back cards never bleed text through */
+    .card-stack-item.smoked-glass {
+      background: linear-gradient(180deg, rgba(17, 21, 28, 0.95) 0%, rgba(10, 13, 18, 0.98) 100%) !important;
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid rgba(255, 255, 255, 0.1) !important;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.09), 0 24px 60px rgba(0, 0, 0, 0.72);
+    }
+
+    /* Primary Translucent Pill ("Explorar sistema" style from Fig. 3) */
+    .btn-asimov-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 18px 8px 9px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(217, 119, 87, 0.35);
+      box-shadow: 0 0 24px rgba(217, 119, 87, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      color: #F8FAFC;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .btn-asimov-primary:hover {
+      background: rgba(217, 119, 87, 0.12);
+      border-color: rgba(217, 119, 87, 0.6);
+      box-shadow: 0 0 32px rgba(217, 119, 87, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      transform: translateY(-1px);
+    }
+    .btn-asimov-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9999px;
+      background: #D97757;
+      color: #07090B;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 16px rgba(217, 119, 87, 0.4);
+      transition: transform 0.25s ease;
+    }
+    .btn-asimov-primary:hover .btn-asimov-icon {
+      transform: scale(1.06);
+    }
+
+    /* Secondary & Header Smoked Pills */
+    .btn-asimov-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #CBD5E1;
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .btn-asimov-pill:hover {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.16);
+      color: #F8FAFC;
+    }
+
+    .nav-pill {
+      padding: 6px 13px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #CBD5E1;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .nav-pill:hover {
+      border-color: rgba(255, 255, 255, 0.18);
+      color: #F8FAFC;
+    }
+    .nav-pill.active {
+      background: rgba(217, 119, 87, 0.06);
+      border-color: rgba(217, 119, 87, 0.3);
+      color: #F3C6B6;
+    }
+
+    /* Editorial Serif H1 (Money in Check DNA) */
+    .asimov-serif-h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.85rem, 5vw, 4.25rem);
+      font-weight: 500;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      padding-bottom: 0.14em;
+      overflow: visible;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-[#D97757]/25 selection:text-white min-h-[100svh] flex flex-col relative">
+
+  <div class="asimov-bg" aria-hidden="true"></div>
+  <div class="ambient-noise" aria-hidden="true"></div>
+
+  <!-- Minimal Architectural Hairlines (No loud beams) -->
+  <div class="fixed inset-0 z-0 pointer-events-none flex w-full max-w-7xl mx-auto border-r border-white/[0.035]">
+    <div class="flex-1 border-l border-white/[0.035] h-full"></div>
+    <div class="flex-1 border-l border-white/[0.035] h-full"></div>
+    <div class="flex-1 border-l border-white/[0.035] h-full"></div>
+    <div class="flex-1 border-l border-white/[0.035] h-full"></div>
+  </div>
+
+  <div class="relative z-10 flex-1 flex flex-col justify-between gap-8 w-full max-w-7xl mx-auto px-5 sm:px-8 py-6 min-h-[100svh]">
+
+    <!-- Smoked Glass Header -->
+    <nav class="smoked-glass rounded-2xl px-5 py-3 flex items-center justify-between gap-4 shrink-0 enter-anim">
+      <a href="https://instagram.com/claude.skill.60" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 group">
+        <div class="w-8 h-8 rounded-full bg-white/[0.04] border border-[#D97757]/40 flex items-center justify-center">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#D97757]"></span>
+        </div>
+        <div class="leading-tight">
+          <span class="text-sm font-semibold tracking-tight text-[#F8FAFC] block">@claude.skill.60</span>
+          <span class="text-[10px] font-mono uppercase tracking-widest text-[#94A3B8]">Claude em 60 segundos</span>
+        </div>
+      </a>
+
+      <div class="hidden md:flex items-center gap-2">
+        <button type="button" data-open-hub="all" class="nav-pill active">Hub (6)</button>
+        <button type="button" data-open-hub="prompt" class="nav-pill">Prompts</button>
+        <button type="button" data-open-hub="skill" class="nav-pill">Skills</button>
+        <button type="button" data-open-vip class="nav-pill">Radar VIP</button>
+      </div>
+
+      <button type="button" data-open-hub="all" class="btn-asimov-pill !py-2 !px-4 !text-xs">
+        <span>Abrir Hub</span>
+        <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-[#94A3B8]"></i>
+      </button>
+    </nav>
+
+    <!-- Single-Fold Main Stage -->
+    <main class="my-auto pt-4 pb-8 sm:py-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/[0.025] border border-white/[0.08] enter-anim enter-d1">
+          <span class="w-2 h-2 rounded-full bg-[#D97757] status-pulse"></span>
+          <span class="font-mono text-[11px] uppercase tracking-widest text-[#94A3B8]">Comando "CLAUDE" · Acesso Liberado</span>
+        </div>
+
+        <!-- Editorial Serif H1 combined with Asimov Smoked Glass -->
+        <h1 class="asimov-serif-h1 text-[#F8FAFC] enter-anim enter-d2">
+          Seu Hub do Claude
+          <span class="block italic text-[#D97757] leading-[1.14] pb-2">
+            pronto em 60 segundos.
+          </span>
+        </h1>
+
+        <p class="hero-subtitle enter-anim enter-d3">
+          Você comentou <strong class="text-[#F8FAFC] font-medium">Claude</strong> e chegou direto na entrega oficial do <strong class="text-[#F8FAFC] font-medium">@claude.skill.60</strong>. Prompts, skills e guias liberados para copiar em <strong class="text-[#F8FAFC] font-medium">1 clique</strong> — sem cadastro obrigatório.
+        </p>
+
+        <!-- Smoked Glass Translucent Pill CTA (Asimov Fig. 3 style) -->
+        <div class="flex flex-wrap items-center gap-4 pt-2 enter-anim enter-d4">
+          <button type="button" data-open-hub="all" class="btn-asimov-primary group">
+            <span class="btn-asimov-icon">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
+            </span>
+            <span>Acessar Hub Liberado (6)</span>
+            <span class="w-7 h-7 rounded-full bg-white/[0.05] border border-white/10 flex items-center justify-center text-[#CBD5E1] group-hover:translate-x-0.5 transition-transform">
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </span>
+          </button>
+
+          <button type="button" data-open-vip class="btn-asimov-pill">
+            <i data-lucide="bell-ring" class="w-4 h-4 text-[#94A3B8]"></i>
+            <span>Radar VIP (opcional)</span>
+          </button>
+        </div>
+
+        <!-- Clean Micro-Proof Strip (No Overlap) -->
+        <div class="flex flex-wrap items-center gap-x-5 gap-y-2 pt-3 pb-2 text-xs font-mono text-[#94A3B8]/80 enter-anim enter-d4">
+          <span class="inline-flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#D97757]"></i> Acesso imediato sem cadastro</span>
+          <span class="inline-flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#D97757]"></i> Copiar em 1 clique</span>
+          <span class="inline-flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#D97757]"></i> Claude Grátis &amp; Pro</span>
+        </div>
+      </div>
+
+      <!-- Right Column: Smoked Glass Interactive 3D Card Stack -->
+      <div class="lg:col-span-5 flex flex-col items-center lg:items-end enter-anim enter-d3">
+        <div class="relative w-full max-w-sm h-[272px] perspective-1000 cursor-pointer group" data-card-stack title="Clique para alternar os cards">
+          <div class="absolute -inset-6 bg-[#D97757]/[0.045] blur-3xl rounded-full pointer-events-none"></div>
+
+          <!-- Card 1 -->
+          <div class="card-stack-item glow-card smoked-glass absolute inset-0 rounded-2xl p-6 flex flex-col justify-between">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-md bg-white/[0.03] border border-white/[0.08] font-mono text-[10px] uppercase tracking-wider text-[#E5987E]">PROMPTS · LIBERADO</span>
+              <i data-lucide="terminal" class="w-4 h-4 text-[#D97757]"></i>
+            </div>
+            <div>
+              <p class="font-mono text-[11px] text-[#94A3B8]/75 mb-1">@claude.skill.60</p>
+              <h3 class="text-[1.25rem] font-medium tracking-tight text-[#F8FAFC] leading-snug">Prompt Mestre de Clareza em 60s</h3>
+              <p class="text-[0.875rem] text-[#94A3B8] mt-2 leading-relaxed">Estrutura pronta para copiar em 1 clique e destravar respostas 10x mais precisas no Claude.</p>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-white/[0.07] text-[11px] font-mono">
+              <span class="text-[#94A3B8]">ACESSO IMEDIATO</span>
+              <button type="button" data-open-hub="prompt" class="inline-flex items-center gap-1 text-[#E5987E] hover:text-white transition-colors cursor-pointer">
+                ABRIR PROMPTS <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="card-stack-item glow-card smoked-glass absolute inset-0 rounded-2xl p-6 flex flex-col justify-between">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-md bg-white/[0.03] border border-white/[0.08] font-mono text-[10px] uppercase tracking-wider text-[#CBD5E1]">SKILLS · REUTILIZÁVEIS</span>
+              <i data-lucide="cpu" class="w-4 h-4 text-[#94A3B8]"></i>
+            </div>
+            <div>
+              <p class="font-mono text-[11px] text-[#94A3B8]/75 mb-1">BIBLIOTECA DA SÉRIE</p>
+              <h3 class="text-[1.25rem] font-medium tracking-tight text-[#F8FAFC] leading-snug">Revisor Natural &amp; Ata 60s</h3>
+              <p class="text-[0.875rem] text-[#94A3B8] mt-2 leading-relaxed">Skills completas prontas para colar nos seus Projetos do Claude e economizar horas.</p>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-white/[0.07] text-[11px] font-mono">
+              <span class="text-[#94A3B8]">SEM BARREIRA</span>
+              <button type="button" data-open-hub="skill" class="inline-flex items-center gap-1 text-[#E5987E] hover:text-white transition-colors cursor-pointer">
+                ABRIR SKILLS <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="card-stack-item glow-card smoked-glass absolute inset-0 rounded-2xl p-6 flex flex-col justify-between">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-md border font-mono text-[10px] uppercase tracking-wider" style="background: rgba(66, 211, 146, 0.12); border-color: rgba(110, 231, 183, 0.22); color: #6EE7B7;">RADAR VIP · OPCIONAL</span>
+              <i data-lucide="bell-ring" class="w-4 h-4 text-[#6EE7B7]"></i>
+            </div>
+            <div>
+              <p class="font-mono text-[11px] text-[#94A3B8]/75 mb-1">NOVIDADES ANTES DE TODOS</p>
+              <h3 class="text-[1.25rem] font-medium tracking-tight text-[#F8FAFC] leading-snug">Alertas de Novos Recursos do Claude</h3>
+              <p class="text-[0.875rem] text-[#94A3B8] mt-2 leading-relaxed">Você escolhe se quer receber no WhatsApp, por e-mail ou nos dois — zero obrigação.</p>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-white/[0.07] text-[11px] font-mono">
+              <span class="text-[#94A3B8]">OPT-IN LIVRE</span>
+              <button type="button" data-open-vip class="inline-flex items-center gap-1 text-[#6EE7B7] hover:text-white transition-colors cursor-pointer">
+                ENTRAR NO RADAR <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-10 flex items-center gap-3">
+          <div class="flex items-center gap-1.5">
+            <button type="button" data-stack-dot class="h-1.5 w-6 rounded-full bg-orange-500 transition-all cursor-pointer" aria-label="Card 1"></button>
+            <button type="button" data-stack-dot class="h-1.5 w-2 rounded-full bg-white/25 transition-all cursor-pointer" aria-label="Card 2"></button>
+            <button type="button" data-stack-dot class="h-1.5 w-2 rounded-full bg-white/25 transition-all cursor-pointer" aria-label="Card 3"></button>
+          </div>
+          <span class="text-[11px] font-mono text-[#94A3B8]/65">↑ Clique na pilha para alternar</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- Smoked Hairline Footer (Zero Overlap) -->
+    <footer class="mt-auto pt-5 border-t border-white/[0.07] relative z-10 flex flex-wrap items-center justify-between gap-3 text-[11px] font-mono text-[#94A3B8]/70 shrink-0 enter-anim enter-d4">
+      <div class="flex items-center gap-2">
+        <span class="w-1.5 h-1.5 rounded-full bg-[#D97757]"></span>
+        <span>@CLAUDE.SKILL.60 · RESPOSTA AO COMANDO "CLAUDE"</span>
+      </div>
+      <div class="flex items-center gap-5">
+        <button type="button" data-open-vip class="hover:text-[#F8FAFC] transition-colors cursor-pointer">RADAR VIP OPCIONAL</button>
+        <a href="https://instagram.com/claude.skill.60" target="_blank" rel="noopener noreferrer" class="hover:text-[#F8FAFC] transition-colors">INSTAGRAM ↗</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Smoked Glass Hub Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="hub-drawer" class="hub-drawer smoked-glass !bg-[#0A0D11]/95" aria-hidden="true" aria-label="Hub de Recursos Liberados">
+    <div class="px-5 sm:px-6 pt-5 pb-4 border-b border-white/[0.08] bg-white/[0.02] shrink-0">
+      <div class="flex items-start justify-between gap-4 mb-4">
+        <div>
+          <div class="inline-flex items-center gap-2 mb-1">
+            <span class="w-2 h-2 rounded-full bg-[#D97757]"></span>
+            <span class="font-mono text-[10px] uppercase tracking-[0.16em] text-[#94A3B8]">
+              Acesso imediato · <span id="count-total">6</span> itens liberados
+            </span>
+          </div>
+          <h2 class="text-3xl text-[#F8FAFC]" style="font-family:'Cormorant Garamond',serif;font-weight:500;">
+            Hub <span class="italic text-[#D97757]">@claude.skill.60</span>
+          </h2>
+        </div>
+        <button id="drawer-close" type="button" class="w-9 h-9 rounded-full border border-white/10 bg-white/[0.03] hover:bg-white/[0.08] text-[#CBD5E1] hover:text-white flex items-center justify-center text-lg cursor-pointer" aria-label="Fechar Hub">×</button>
+      </div>
+      <div id="hub-tabs" class="flex items-center gap-2 overflow-x-auto pb-0.5" role="tablist"></div>
+    </div>
+    <div id="hub-list" class="flex-1 min-h-0 overflow-y-auto p-4 sm:p-5 space-y-3 bg-[#07090B]/90"></div>
+    <div class="px-5 sm:px-6 py-4 border-t border-white/[0.08] bg-white/[0.02] flex flex-wrap items-center justify-between gap-3 shrink-0">
+      <div class="text-xs">
+        <strong class="block text-[#F8FAFC] font-medium">Curtiu os materiais?</strong>
+        <span class="text-[#94A3B8]">Entre no Radar VIP opcional para receber as próximas skills primeiro.</span>
+      </div>
+      <button type="button" data-open-vip class="btn-asimov-pill !py-2 !px-4 !text-xs">
+        <span>Entrar no Radar VIP</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Smoked Glass VIP Dialog -->
+  <dialog id="vip-dialog" class="vip-dialog smoked-glass !bg-[#0A0D11]/95" aria-labelledby="vip-title">
+    <button id="vip-close" type="button" class="absolute right-4 top-4 w-8 h-8 rounded-full border border-white/10 bg-white/[0.03] hover:bg-white/[0.08] text-[#CBD5E1] hover:text-white flex items-center justify-center cursor-pointer" aria-label="Fechar Radar VIP">×</button>
+    <div id="vip-pane-form">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.03] border border-white/[0.08] font-mono text-[10px] uppercase tracking-widest text-[#94A3B8] mb-4">
+        <span class="w-1.5 h-1.5 rounded-full bg-[#D97757]"></span> Radar VIP · 100% Opcional
+      </div>
+      <h2 id="vip-title" class="text-3xl sm:text-4xl text-[#F8FAFC]" style="font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1;">
+        Receba novidades do Claude <span class="italic text-[#D97757]">antes de todos.</span>
+      </h2>
+      <p class="text-[13.5px] text-[#94A3B8] mt-2.5 leading-relaxed">
+        Você <strong class="text-[#F8FAFC] font-medium">não precisa</strong> se cadastrar para acessar o Hub. Mas se quiser receber alertas de novas skills, informe <strong class="text-[#F8FAFC] font-medium">só o que preferir</strong> (WhatsApp, e-mail ou os dois).
+      </p>
+      <form id="vip-form" class="mt-5 space-y-3.5" novalidate>
+        <div>
+          <label for="vip-nome" class="block font-mono text-[10px] uppercase tracking-wider text-[#94A3B8] mb-1.5">Nome <span class="opacity-60">(opcional)</span></label>
+          <input id="vip-nome" name="nome" type="text" class="ds-input" placeholder="Como podemos te chamar?" autocomplete="given-name" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="vip-whatsapp" class="block font-mono text-[10px] uppercase tracking-wider text-[#94A3B8] mb-1.5">WhatsApp <span class="text-[#D97757]">(opcional)</span></label>
+            <input id="vip-whatsapp" name="whatsapp" type="tel" class="ds-input" placeholder="(11) 99999-9999" autocomplete="tel" />
+          </div>
+          <div>
+            <label for="vip-email" class="block font-mono text-[10px] uppercase tracking-wider text-[#94A3B8] mb-1.5">E-mail <span class="text-[#D97757]">(opcional)</span></label>
+            <input id="vip-email" name="email" type="email" class="ds-input" placeholder="voce@email.com" autocomplete="email" />
+          </div>
+        </div>
+        <button id="vip-submit" type="submit" class="btn-asimov-primary w-full justify-between !mt-4">
+          <span class="btn-asimov-icon"><i data-lucide="send" class="w-3.5 h-3.5"></i></span>
+          <span data-btn-text>Quero receber novidades</span>
+          <i data-lucide="arrow-right" class="w-4 h-4 text-[#CBD5E1]"></i>
+        </button>
+        <p id="vip-status" class="text-xs font-medium min-h-[16px]" aria-live="polite"></p>
+        <p class="text-[11px] font-mono text-[#94A3B8]/65">Zero spam. Você escolhe o canal e sai com 1 clique quando quiser.</p>
+      </form>
+    </div>
+    <div id="vip-pane-success" class="hidden py-2">
+      <div class="w-11 h-11 rounded-full flex items-center justify-center mb-4" style="background: rgba(66, 211, 146, 0.12); border: 1px solid rgba(110, 231, 183, 0.25); color: #6EE7B7;">
+        <i data-lucide="check" class="w-5 h-5"></i>
+      </div>
+      <p class="font-mono text-[10px] uppercase tracking-widest text-[#6EE7B7] mb-1">Confirmado no Radar VIP</p>
+      <h2 class="text-3xl text-[#F8FAFC]" style="font-family:'Cormorant Garamond',serif;font-weight:500;">Tudo certo por aqui!</h2>
+      <p id="vip-success-summary" class="text-sm text-[#94A3B8] mt-2 leading-relaxed"></p>
+      <button type="button" data-open-hub="all" class="btn-asimov-primary w-full justify-center mt-6">
+        <span>Voltar para o Hub de Materiais</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </button>
+    </div>
+  </dialog>
+
+  <div id="ds-toast" class="ds-toast" role="status" aria-live="polite">
+    <div class="flex items-center gap-2.5 px-4 py-3 rounded-xl bg-[#0D1117]/95 backdrop-blur-xl border border-white/12 shadow-2xl text-xs font-mono text-[#F8FAFC]">
+      <i data-lucide="check-circle-2" class="w-4 h-4 text-[#6EE7B7] shrink-0"></i>
+      <span id="ds-toast-text">Copiado!</span>
+    </div>
+  </div>
+
+  <script src="assets/js/hub-data.js?v=7"></script>
+  <script src="assets/js/landing.js?v=7"></script>
+</body>
+</html>
