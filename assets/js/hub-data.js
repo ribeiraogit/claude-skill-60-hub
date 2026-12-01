@@ -9,9 +9,8 @@
 window.CLAUDE_LP_CONFIG = {
   brandHandle: '@claude.skill.60',
   instagramUrl: 'https://instagram.com/claude.skill.60',
-  // Webhook real do n8n (Capture Radar VIP Claude 60s -> Data Table radar_vip_claude_60s)
-  // Quando publicar a landing page na internet, troque localhost:5678 pelo dominio publico do seu n8n.
-  n8nWebhookUrl: 'http://localhost:5678/webhook/claude-radar-vip',
+  // Endpoint 24h no Cloudflare Workers + D1 (banco radar-vip-claude60s)
+  n8nWebhookUrl: 'https://claude60s-radar-vip.contatoantunesadv.workers.dev/webhook/claude-radar-vip',
   sourceTag: 'comando-claude-instagram'
 };
 
