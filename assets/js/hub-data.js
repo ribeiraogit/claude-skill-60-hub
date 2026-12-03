@@ -116,4 +116,171 @@ Transcrição: [COLE AQUI]`
 
 Regra de ouro: comece no Sonnet; escale para o Opus só quando precisar de profundidade máxima.`
   }
+  ,
+  {
+    id: 'skill-auditor-anti-alucinacao',
+    category: 'skill',
+    episode: 'EXTRA 01',
+    title: 'Skill: Auditor Anti-Alucinação',
+    summary: 'Verifica afirmações, números e citações de qualquer texto antes de você publicar ou enviar.',
+    content: `# SKILL: AUDITOR ANTI-ALUCINAÇÃO
+Objetivo: Auditar qualquer texto ou resposta antes do envio final.
+
+Regras obrigatórias:
+- Liste toda afirmação factual, número, data, lei ou citação do texto.
+- Marque cada item como [VERIFICADO], [SEM FONTE] ou [SUSPEITO].
+- Nunca invente fontes para justificar um dado.
+- Ao final, entregue a versão corrigida removendo ou sinalizando o que não tem comprovação.
+
+Texto para auditar: [COLE AQUI]`
+  },
+  {
+    id: 'skill-leitor-pdf-longo',
+    category: 'skill',
+    episode: 'EXTRA 02',
+    title: 'Skill: Leitor de PDF Longo (Datas & Riscos)',
+    summary: 'Extrai de contratos, editais ou relatórios apenas o que exige ação, prazos e pontos críticos.',
+    content: `# SKILL: LEITOR DE PDF LONGO
+Objetivo: Ler documentos extensos e devolver somente o que exige decisão.
+
+Estrutura obrigatória:
+1. Resumo executivo em 3 linhas.
+2. Prazos e datas críticas (em ordem cronológica).
+3. Riscos, multas ou cláusulas de atenção.
+4. Próximas ações recomendadas (máximo 5 itens).
+
+Documento: [ANEXE O PDF OU COLE O TEXTO]`
+  },
+  {
+    id: 'skill-roteirista-reels-gancho',
+    category: 'skill',
+    episode: 'EXTRA 03',
+    title: 'Skill: Roteirista de Reels/TikTok (Gancho 3s)',
+    summary: 'Transforma qualquer assunto técnico em roteiro falado de ~60–75s com gancho forte e CTA.',
+    content: `# SKILL: ROTEIRISTA DE REELS & TIKTOK
+Objetivo: Criar roteiro falado natural (write for the ear, not the eye).
+
+Regras obrigatórias:
+- Gancho nos primeiros 3 segundos sem introdução vazia.
+- Frases curtas (10 a 12 palavras), diretas e sem jargão difícil.
+- Divisão em: Gancho, Problema, Solução prática e Fechamento com CTA.
+- Duração-alvo: 60 a 75 segundos em leitura falada.
+
+Tema do vídeo: [DESCREVA O TEMA AQUI]`
+  },
+  {
+    id: 'skill-proposta-comercial',
+    category: 'skill',
+    episode: 'EXTRA 04',
+    title: 'Skill: Gerador de Proposta Comercial',
+    summary: 'Converte anotações soltas de uma reunião em proposta estruturada com escopo, prazo e valor.',
+    content: `# SKILL: PROPOSTA COMERCIAL EM 1 CLIQUE
+Objetivo: Transformar notas de call em proposta pronta para enviar ao cliente.
+
+Estrutura obrigatória:
+1. Diagnóstico rápido da dor do cliente.
+2. Escopo exato do que está incluído (e o que NÃO está).
+3. Prazo de entrega e marcos.
+4. Investimento e condições de pagamento.
+5. Próximo passo para aprovação imediata.
+
+Anotações da reunião: [COLE SUAS NOTAS AQUI]`
+  },
+  {
+    id: 'skill-cacador-gargalos-planilha',
+    category: 'skill',
+    episode: 'EXTRA 05',
+    title: 'Skill: Caçador de Gargalos em Planilhas',
+    summary: 'Analisa CSV/tabelas de vendas ou custos e aponta os 3 maiores vazamentos ou oportunidades.',
+    content: `# SKILL: CAÇADOR DE GARGALOS EM PLANILHAS
+Objetivo: Encontrar dinheiro parado ou desperdício em dados tabulares.
+
+Regras obrigatórias:
+- Identifique os 3 maiores gargalos ou anomalias numéricas.
+- Mostre o impacto estimado de cada um em valor ou percentual.
+- Sugira 1 ação prática e imediata por gargalo.
+
+Dados / CSV: [ANEXE A PLANILHA OU COLE OS DADOS]`
+  },
+  {
+    id: 'skill-arquiteto-system-prompt',
+    category: 'skill',
+    episode: 'EXTRA 06',
+    title: 'Skill: Arquiteto de System Prompt',
+    summary: 'Transforma um pedido vago em um prompt de sistema profissional com regras, formato e travas.',
+    content: `# SKILL: ARQUITETO DE SYSTEM PROMPT
+Objetivo: Criar instruções de sistema reutilizáveis para Projetos ou Agentes.
+
+Estrutura obrigatória:
+- Papel e objetivo claro do assistente.
+- Regras inegociáveis (o que sempre fazer e o que nunca fazer).
+- Formato exato da resposta esperada.
+- Critério de verificação antes de concluir.
+
+O que o agente precisa fazer: [DESCREVA AQUI]`
+  },
+  {
+    id: 'skill-respondedor-comentarios',
+    category: 'skill',
+    episode: 'EXTRA 07',
+    title: 'Skill: Respondedor de Comentários (Conversão)',
+    summary: 'Cria respostas curtas e naturais para transformar perguntas nos comentários em leads.',
+    content: `# SKILL: RESPONDEDOR DE COMENTÁRIOS
+Objetivo: Responder dúvidas em redes sociais com tom humano e foco em conversão.
+
+Regras obrigatórias:
+- Máximo 2 linhas por resposta.
+- Tom leve, direto e sem parecer robô de atendimento.
+- Quando houver interesse, direcione para a palavra-chave ou link oficial.
+
+Comentário recebido: [COLE O COMENTÁRIO AQUI]`
+  },
+  {
+    id: 'skill-raio-x-concorrentes',
+    category: 'skill',
+    episode: 'EXTRA 08',
+    title: 'Skill: Raio-X de Concorrentes',
+    summary: 'Compara a oferta de dois concorrentes e mostra onde você pode se diferenciar rápido.',
+    content: `# SKILL: RAIO-X DE CONCORRENTES
+Objetivo: Mapear brechas de posicionamento e oferta.
+
+Estrutura obrigatória:
+1. Pontos fortes e fracos de cada concorrente.
+2. O que ambos estão ignorando (oceano azul).
+3. 3 ângulos de diferenciação imediata para sua oferta.
+
+Concorrentes / Links / Textos: [COLE AQUI]`
+  },
+  {
+    id: 'skill-debugger-cirurgico',
+    category: 'skill',
+    episode: 'EXTRA 09',
+    title: 'Skill: Debugger Cirúrgico de Código',
+    summary: 'Recebe o erro + trecho e devolve só a causa raiz e a correção mínima sem reescrever tudo.',
+    content: `# SKILL: DEBUGGER CIRÚRGICO
+Objetivo: Corrigir bugs com alteração mínima e verificável.
+
+Regras obrigatórias:
+- Explique a causa raiz em no máximo 2 linhas.
+- Mostre apenas o diff/trecho exato que precisa mudar (não reescreva o arquivo inteiro).
+- Indique o comando ou teste para validar a correção.
+
+Erro + trecho de código: [COLE AQUI]`
+  },
+  {
+    id: 'skill-grade-semanal-conteudo',
+    category: 'skill',
+    episode: 'EXTRA 10',
+    title: 'Skill: Grade Semanal de Conteúdo (7 Dias)',
+    summary: 'Gera 7 ideias prontas (gancho, formato e CTA) a partir de 1 único tema do seu nicho.',
+    content: `# SKILL: GRADE SEMANAL DE CONTEÚDO
+Objetivo: Transformar 1 tema central em 7 peças de conteúdo distribuídas na semana.
+
+Para cada dia (Segunda a Domingo), entregue:
+- Formato (Reel, Carrossel, Post curto ou Story).
+- Gancho de abertura (1 frase).
+- Ideia central em 2 linhas + CTA.
+
+Tema central da semana: [INFORME O TEMA AQUI]`
+  }
 ];
