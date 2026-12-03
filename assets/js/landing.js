@@ -285,7 +285,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="flex items-start justify-between gap-3">
             <button type="button" class="text-left flex-1 min-w-0 group" data-toggle="${esc(item.id)}" aria-expanded="${isOpen}">
               <div class="flex items-center flex-wrap gap-2 mb-1.5">
-                <span class="px-2 py-0.5 rounded-md border font-mono text-[10px] uppercase tracking-wider ${badgeStyle}">${esc(item.categoryLabel)}</span>
+                <span class="px-2 py-0.5 rounded-md border font-mono text-[10px] uppercase tracking-wider ${badgeStyle}">${esc(item.categoryLabel || (item.category === 'prompt' ? 'Prompt' : item.category === 'skill' ? 'Skill' : 'Guia'))}</span>
                 <span class="font-mono text-[10px] text-white/40">${esc(item.episode)}</span>
                 <span class="font-mono text-[10px] text-orange-400/80">${isOpen ? '▾ aberto' : '▸ ver completo'}</span>
               </div>

@@ -445,5 +445,135 @@ Regras obrigatórias:
 - Depois das 3 explicações, peça: "agora me faça uma pergunta pra eu testar se entendi".
 
 Assunto: [DESCREVA AQUI]`
+  },
+  {
+    id: 'guia-memoria-entre-conversas',
+    category: 'guia',
+    categoryLabel: 'Guia',
+    episode: 'EXTRA 21',
+    title: 'Guia: Claude Lembrando de Você Entre Conversas',
+    summary: 'Como a memória funciona e o que fazer pra ele lembrar de você sem precisar reexplicar tudo.',
+    content: `GUIA DE BOLSO — MEMÓRIA DO CLAUDE:
+• O Claude pode guardar fatos sobre você entre conversas (nome, profissão, preferências) se a memória estiver ativada nas configurações.
+• Ele só usa o que você mesmo contou — nunca inventa nada sobre você.
+• Pra corrigir algo errado, basta dizer "esqueça que eu disse X" ou "atualize: agora é Y".
+• Pra apagar tudo, é só desativar a memória nas configurações da conta.`
+  },
+  {
+    id: 'guia-quando-ativar-busca-web',
+    category: 'guia',
+    categoryLabel: 'Guia',
+    episode: 'EXTRA 22',
+    title: 'Guia: Quando Ativar a Busca na Web',
+    summary: 'Entenda quando o Claude já sabe a resposta e quando ele precisa pesquisar ao vivo.',
+    content: `GUIA DE BOLSO — BUSCA NA WEB:
+• Pergunta sobre fato fixo (história, definição, como algo funciona) → não precisa de busca.
+• Pergunta sobre "quem é", "quanto custa hoje", "ainda existe", notícia recente → PRECISA de busca.
+• Se a busca estiver desligada e a pergunta for atual, ele avisa em vez de chutar uma data velha.
+• Dica: peça explicitamente "busque na web antes de responder" se achar que ele vai usar informação desatualizada.`
+  },
+  {
+    id: 'guia-artifact-vs-resposta-normal',
+    category: 'guia',
+    categoryLabel: 'Guia',
+    episode: 'EXTRA 23',
+    title: 'Guia: Artifact vs Resposta Normal',
+    summary: 'Como saber se seu pedido merece virar um Artifact (documento/app separado) ou só uma resposta no chat.',
+    content: `GUIA DE BOLSO — QUANDO PEDIR UM ARTIFACT:
+• Vai usar de novo, editar ou compartilhar depois? → peça Artifact.
+• É código, documento longo, planilha ou algo visual (app, calculadora, gráfico)? → peça Artifact.
+• É só uma dúvida rápida ou explicação de 2 parágrafos? → deixe no chat mesmo.
+• Frase mágica: "crie isso como um documento/app separado" já direciona o Claude certo.`
+  },
+  {
+    id: 'guia-anexando-arquivo-certo',
+    category: 'guia',
+    categoryLabel: 'Guia',
+    episode: 'EXTRA 24',
+    title: 'Guia: Anexando Arquivo Certo',
+    summary: 'O que o Claude consegue ler direto e o que precisa de um passo a mais.',
+    content: `GUIA DE BOLSO — ANEXOS:
+• PDF, Word, Excel, imagem, CSV: pode anexar direto, ele lê sozinho.
+• PDF escaneado (foto de documento): funciona, mas pode perder um pouco de precisão em tabelas.
+• Vários arquivos de uma vez: ele compara entre eles se você pedir ("compare o arquivo A com o B").
+• Dica: sempre diga o que quer extrair ("liste os valores", "ache a cláusula X") em vez de só "analise".`
+  },
+  {
+    id: 'guia-celular-vs-computador',
+    category: 'guia',
+    categoryLabel: 'Guia',
+    episode: 'EXTRA 25',
+    title: 'Guia: Celular vs Computador — O Que Muda',
+    summary: 'As diferenças reais de usar o Claude no app do celular e no navegador do computador.',
+    content: `GUIA DE BOLSO — CELULAR VS COMPUTADOR:
+• Artifacts e documentos longos: mais fáceis de editar no computador.
+• Ditar por voz e anexar foto rápida: mais prático no celular.
+• Projetos e memória: funcionam igual nos dois, é a mesma conta.
+• Trabalho que precisa de várias abas/referências abertas: prefira o computador.`
+  },
+  {
+    id: 'guia-limite-de-mensagens',
+    category: 'guia',
+    categoryLabel: 'Guia',
+    episode: 'EXTRA 26',
+    title: 'Guia: Limite de Mensagens Sem Desperdício',
+    summary: 'Como não "gastar" seu limite diário com perguntas que não precisavam dele.',
+    content: `GUIA DE BOLSO — ECONOMIZANDO LIMITE:
+• Pergunta simples e repetitiva → use o modelo mais rápido/leve, não o mais potente.
+• Junte perguntas relacionadas numa mensagem só, em vez de mandar uma por vez.
+• Edite a mensagem anterior em vez de mandar "não, quis dizer outra coisa" como mensagem nova.
+• Use Projetos pra não repetir contexto — isso economiza mensagens de "briefing".`
+  },
+  {
+    id: 'guia-projeto-vs-conversa-solta',
+    category: 'guia',
+    categoryLabel: 'Guia',
+    episode: 'EXTRA 27',
+    title: 'Guia: Projeto vs Conversa Solta',
+    summary: 'Quando vale a pena criar um Projeto e quando é melhor só abrir uma conversa nova.',
+    content: `GUIA DE BOLSO — PROJETO VS CONVERSA SOLTA:
+• Vai usar o mesmo contexto várias vezes (seu negócio, seu tom, seus clientes) → crie um Projeto.
+• É uma pergunta pontual, só dessa vez → conversa solta é suficiente.
+• Projeto guarda arquivos de referência fixos (Knowledge); conversa solta não guarda nada depois que fecha.
+• Regra prática: se você se pegar colando o mesmo contexto de novo, era hora de virar Projeto.`
+  },
+  {
+    id: 'guia-pedindo-fonte-certa',
+    category: 'guia',
+    categoryLabel: 'Guia',
+    episode: 'EXTRA 28',
+    title: 'Guia: Pedindo Fonte Certa Pro Claude',
+    summary: 'Como garantir que uma resposta sobre fatos atuais venha com fonte confiável, não "achismo".',
+    content: `GUIA DE BOLSO — PEDINDO FONTE:
+• Peça: "cite a fonte de cada informação" — ele linka a página usada na busca.
+• Para números (preço, estatística, data), peça "confirme com pelo menos 2 fontes diferentes".
+• Se a fonte for antiga, ele avisa — mas você pode forçar: "use só fontes dos últimos 30 dias".
+• Nunca aceite número sem fonte em decisão importante — peça pra ele reformular com fonte.`
+  },
+  {
+    id: 'guia-claude-code-quando-vale',
+    category: 'guia',
+    categoryLabel: 'Guia',
+    episode: 'EXTRA 29',
+    title: 'Guia: Claude Code — Quando Vale a Pena',
+    summary: 'A diferença entre o Claude normal e o Claude Code, e quando migrar pra ele.',
+    content: `GUIA DE BOLSO — CLAUDE CODE:
+• Claude normal: ótimo pra escrever um trecho de código ou tirar dúvida pontual.
+• Claude Code: feito pra mexer direto num projeto inteiro, rodar comandos e editar vários arquivos de uma vez.
+• Se você copia e cola código entre o chat e seu editor toda hora → já é hora do Claude Code.
+• Claude Code também roda tarefas longas sozinho enquanto você faz outra coisa.`
+  },
+  {
+    id: 'guia-corrigindo-sem-perder-tempo',
+    category: 'guia',
+    categoryLabel: 'Guia',
+    episode: 'EXTRA 30',
+    title: 'Guia: Corrigindo o Claude Sem Perder Tempo',
+    summary: 'O jeito mais rápido de corrigir uma resposta errada, sem reescrever o pedido do zero.',
+    content: `GUIA DE BOLSO — CORRIGINDO RÁPIDO:
+• Resposta quase certa, só um detalhe errado → corrija só esse ponto: "mantenha tudo igual, só troque X por Y".
+• Resposta no tom errado → "mesmo conteúdo, mas num tom mais [formal/casual/direto]".
+• Resposta grande errada desde a base → melhor editar a mensagem original do que tentar consertar por cima.
+• Evite "faz de novo" sozinho — diga o que especificamente estava errado, ou ele repete o mesmo erro.`
   }
 ];
