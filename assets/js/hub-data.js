@@ -656,5 +656,15 @@ Assunto: [DESCREVA AQUI]`
     summary: 'Gráficos animados, cenas 3D, explicações visuais e mini-games, lado a lado com o original — tudo liberado de graça.',
     content: 'Alguém gastou US$ 3.000 para reunir mais de 400 vídeos virais feitos com IA e liberou tudo de graça — com o prompt exato de cada um!\n\nTem gráfico animado, cena em 3D, explicação visual e até mini-games, com comparação lado a lado entre o original e o remake ao vivo.',
     igUrl: 'https://www.instagram.com/reel/DgeloKQBfrt/'
+  },
+  {
+    id: 'post-7-recursos-claude-visibilidade-ia',
+    category: 'post',
+    categoryLabel: 'Post',
+    episode: 'POST 09',
+    title: 'Post: 7 Recursos do Claude Que Mudam Como Você Usa a IA',
+    summary: 'Pare de usar o Claude como buscador: estratégia de conteúdo, visibilidade para IA, identidade da marca, integrações e campanhas.',
+    content: 'Você ainda usa o Claude como se fosse um buscador? Esses sete recursos mudam isso.\n\nEstude o que já funciona no seu nicho, organize seu conteúdo para ser encontrado por IAs, salve suas cores e tom de voz, conecte o Claude às ferramentas que você usa e teste sua estratégia como um painel de especialistas antes de gastar em campanhas.',
+    igUrl: 'https://www.instagram.com/reel/Dgfxax2Rf6v/'
   }
 ];
