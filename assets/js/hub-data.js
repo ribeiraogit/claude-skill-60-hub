@@ -578,13 +578,83 @@ Assunto: [DESCREVA AQUI]`
   }
   ,
   {
-    id: 'post-como-criar-agente-ia-10-minutos',
+    id: 'post-estudio-animacao-3d-claude',
     category: 'post',
     categoryLabel: 'Post',
     episode: 'POST 01',
-    title: 'Post: Como Criar um Agente de IA com Claude em 10 Minutos',
-    summary: 'Carrossel passo a passo (10 passos) publicado no Instagram: do login no claude.ai ate colocar o agente no ar, sem codigo.',
-    content: 'Carrossel publicado em @claude.skill.60 — acesse o perfil para ver o post completo e os proximos.',
-    igUrl: 'https://www.instagram.com/claude.skill.60/'
+    title: 'Post: Claude Vira Estúdio de Animação 3D',
+    summary: '3 skills gratuitas (Animate, Blender Skills, Earshot) transformam o Claude Code num estúdio completo de animação.',
+    content: 'Três skills gratuitas transformam o seu Claude Code num estúdio completo de animação:\n\n1) Animate — roteiro, storyboard e código em vários estilos (papel recortado, nanquim, pixel art, isométrico)\n2) Blender Skills — 94 skills pro Claude controlar modelagem e cenas em 3D\n3) Earshot — +900 efeitos sonoros sincronizados na linha do tempo\n\nDa ideia ao vídeo pronto sem abrir nenhum editor.',
+    igUrl: 'https://www.instagram.com/reel/DgcHaWDKQ6I/'
+  }  ,
+  {
+    id: 'post-chatgpt-dentro-claude-code',
+    category: 'post',
+    categoryLabel: 'Post',
+    episode: 'POST 02',
+    title: 'Post: Modelos do ChatGPT Dentro do Claude Code',
+    summary: 'Painel único: troca automática de conta, roteamento por custo e tokens/skills/MCP centralizados.',
+    content: 'Agora você pode usar os modelos do ChatGPT dentro do Claude Code e o Claude dentro do Codex num único painel:\n\n1) Troca automática de conta ao atingir o limite (sem travar)\n2) Roteamento por custo: modelos baratos no simples, avançados no complexo\n3) Painel de tokens, skills e servidores MCP centralizados\n\nGratuito, código aberto e roda no Windows, Mac e Linux.',
+    igUrl: 'https://www.instagram.com/reel/DgdEbd9TG5A/'
+  }  ,
+  {
+    id: 'post-skill-mais-poderosa-diretorio',
+    category: 'post',
+    categoryLabel: 'Post',
+    episode: 'POST 03',
+    title: 'Post: A Skill do Claude Mais Poderosa Até Agora',
+    summary: 'Pesquisa entre +1,4 milhão de skills e instala a melhor pro seu objetivo automaticamente — já passou de 4 milhões de instalações.',
+    content: 'Acabaram de criar a skill do Claude mais poderosa até agora — feita por um engenheiro da Vercel:\n\n1) Pesquisa em um diretório com +1,4 milhão de skills\n2) Escolhe e instala automaticamente a melhor pro seu objetivo\n3) Já passou de 4 milhões de instalações\n\nUm arsenal pronto direto no seu setup Claude.',
+    igUrl: 'https://www.instagram.com/reel/DgdaQEcBnWp/'
+  }  ,
+  {
+    id: 'post-editor-video-ia-gratis',
+    category: 'post',
+    categoryLabel: 'Post',
+    episode: 'POST 04',
+    title: 'Post: Editor de Vídeo com IA 100% Grátis no Claude Code',
+    summary: '4 ferramentas gratuitas (HyperFrames, FFmpeg, Whisper, yt-dlp) para cortar, legendar e editar vídeo por comando em português.',
+    content: 'Monte seu próprio editor de vídeo com IA 100% gratuito direto no Claude Code!\n\nCom 4 ferramentas gratuitas (HyperFrames, FFmpeg, Whisper e yt-dlp), você corta silêncios, gera legendas, adiciona trilha e edita tudo por comando em português.',
+    igUrl: 'https://www.instagram.com/reel/DgeaKAVhcNH/'
+  }  ,
+  {
+    id: 'post-skill-descobre-viral-nicho',
+    category: 'post',
+    categoryLabel: 'Post',
+    episode: 'POST 05',
+    title: 'Post: A Skill Que Descobre o Que Vai Viralizar no Seu Nicho',
+    summary: 'Last 30 Days (+70K estrelas no GitHub) vasculha Reddit, X e YouTube e entrega os temas certos antes de todo mundo.',
+    content: 'Essa skill gratuita descobre o que vai viralizar no seu nicho antes de todo mundo!\n\nA Last 30 Days (+70K estrelas no GitHub) vasculha Reddit, X e YouTube filtrando só os últimos 30 dias, cruza os comentários e entrega os temas prontos com o ângulo certo.',
+    igUrl: 'https://www.instagram.com/reel/DgedSAWBGLD/'
+  }  ,
+  {
+    id: 'post-3-plugins-economizar-tokens',
+    category: 'post',
+    categoryLabel: 'Post',
+    episode: 'POST 06',
+    title: 'Post: 3 Plugins Grátis Para o Seu Limite do Claude Render Mais',
+    summary: 'RTK (-90% tokens no terminal), Context Mode e Headroom (-95% tokens em arquivos pesados).',
+    content: 'Seu limite do Claude acaba no meio do dia? Instala esses 3 plugins gratuitos agora!\n\nRTK (-90% tokens no terminal), Context Mode (guarda respostas fora da conversa) e Headroom (-95% tokens em arquivos pesados).',
+    igUrl: 'https://www.instagram.com/reel/DgefkMmT7wG/'
+  }  ,
+  {
+    id: 'post-claude-toca-canal-youtube',
+    category: 'post',
+    categoryLabel: 'Post',
+    episode: 'POST 07',
+    title: 'Post: O Claude Toca Seu Canal do YouTube Inteiro',
+    summary: '11 skills juntas: roteiro, títulos, thumbnails, edição, comentários, estratégia e engenharia reversa de vídeos virais.',
+    content: 'O Claude agora consegue tocar o seu canal do YouTube inteiro — e é totalmente grátis!\n\nSão 11 skills trabalhando juntas: roteiros com 21 fórmulas de gancho, títulos, thumbnails, edição, comentários, estratégia e engenharia reversa de vídeos virais.',
+    igUrl: 'https://www.instagram.com/reel/Dgejo6cRaxR/'
+  }  ,
+  {
+    id: 'post-400-videos-virais-ia-prompts',
+    category: 'post',
+    categoryLabel: 'Post',
+    episode: 'POST 08',
+    title: 'Post: 400+ Vídeos Virais de IA Com o Prompt Exato de Cada Um',
+    summary: 'Gráficos animados, cenas 3D, explicações visuais e mini-games, lado a lado com o original — tudo liberado de graça.',
+    content: 'Alguém gastou US$ 3.000 para reunir mais de 400 vídeos virais feitos com IA e liberou tudo de graça — com o prompt exato de cada um!\n\nTem gráfico animado, cena em 3D, explicação visual e até mini-games, com comparação lado a lado entre o original e o remake ao vivo.',
+    igUrl: 'https://www.instagram.com/reel/DgeloKQBfrt/'
   }
 ];
