@@ -197,8 +197,33 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // Hub Filter Tabs
-  const getFiltered = () =>
-    activeCategory === 'all' ? resources : resources.filter((r) => r.category === activeCategory);
+  let searchQuery = '';
+
+  const getFiltered = () => {
+    const byCat = activeCategory === 'all' ? resources : resources.filter((r) => r.category === activeCategory);
+    const q = searchQuery.trim().toLowerCase();
+    if (!q) return byCat;
+    return byCat.filter((r) =>
+      [r.title, r.summary, r.description, r.content, r.prompt, r.episode].some(
+        (v) => typeof v === 'string' && v.toLowerCase().includes(q)
+      )
+    );
+  };
+
+  if (tabsEl && !document.getElementById('hub-search')) {
+    tabsEl.insertAdjacentHTML(
+      'afterend',
+      `<div style="margin-top:12px;"><input id="hub-search" type="search" placeholder="Buscar por termo (ex.: vídeo, tokens, skill...)" style="width:100%;max-width:420px;padding:10px 14px;border-radius:999px;border:1px solid rgba(255,255,255,0.14);background:rgba(15,23,42,0.85);color:#f8fafc;font-size:14px;outline:none;" /></div>`
+    );
+    document.getElementById('hub-search').addEventListener('input', (e) => {
+      searchQuery = e.target.value || '';
+      const filtered = getFiltered();
+      if (filtered.length && !filtered.some((r) => r.id === openResourceId)) {
+        openResourceId = filtered[0].id;
+      }
+      renderList();
+    });
+  }
 
   const renderTabs = () => {
     if (!tabsEl) return;
