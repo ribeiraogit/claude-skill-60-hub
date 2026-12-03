@@ -576,4 +576,15 @@ Assunto: [DESCREVA AQUI]`
 • Resposta grande errada desde a base → melhor editar a mensagem original do que tentar consertar por cima.
 • Evite "faz de novo" sozinho — diga o que especificamente estava errado, ou ele repete o mesmo erro.`
   }
+  ,
+  {
+    id: 'post-como-criar-agente-ia-10-minutos',
+    category: 'post',
+    categoryLabel: 'Post',
+    episode: 'POST 01',
+    title: 'Post: Como Criar um Agente de IA com Claude em 10 Minutos',
+    summary: 'Carrossel passo a passo (10 passos) publicado no Instagram: do login no claude.ai ate colocar o agente no ar, sem codigo.',
+    content: 'Carrossel publicado em @claude.skill.60 — acesse o perfil para ver o post completo e os proximos.',
+    igUrl: 'https://www.instagram.com/claude.skill.60/'
+  }
 ];

@@ -231,7 +231,8 @@ document.addEventListener('DOMContentLoaded', () => {
       all: resources.length,
       prompt: resources.filter((r) => r.category === 'prompt').length,
       skill: resources.filter((r) => r.category === 'skill').length,
-      guia: resources.filter((r) => r.category === 'guia').length
+      guia: resources.filter((r) => r.category === 'guia').length,
+      post: resources.filter((r) => r.category === 'post').length
     };
     if (countTotalEl) countTotalEl.textContent = counts.all;
 
@@ -239,7 +240,8 @@ document.addEventListener('DOMContentLoaded', () => {
       { key: 'all', label: 'Todos', count: counts.all },
       { key: 'prompt', label: 'Prompts', count: counts.prompt },
       { key: 'skill', label: 'Skills', count: counts.skill },
-      { key: 'guia', label: 'Guias', count: counts.guia }
+      { key: 'guia', label: 'Guias', count: counts.guia },
+      { key: 'post', label: 'Posts', count: counts.post }
     ];
 
     tabsEl.innerHTML = defs
@@ -278,14 +280,16 @@ document.addEventListener('DOMContentLoaded', () => {
             ? 'bg-orange-500/15 border-orange-500/35 text-orange-300'
             : item.category === 'skill'
               ? 'bg-amber-400/15 border-amber-400/35 text-amber-200'
-              : 'bg-emerald-500/15 border-emerald-500/35 text-emerald-300';
+              : item.category === 'post'
+                ? 'bg-pink-500/15 border-pink-500/35 text-pink-300'
+                : 'bg-emerald-500/15 border-emerald-500/35 text-emerald-300';
 
         return `
         <article class="glow-card rounded-2xl p-4 ${isOpen ? '!border-orange-500/45' : ''}">
           <div class="flex items-start justify-between gap-3">
             <button type="button" class="text-left flex-1 min-w-0 group" data-toggle="${esc(item.id)}" aria-expanded="${isOpen}">
               <div class="flex items-center flex-wrap gap-2 mb-1.5">
-                <span class="px-2 py-0.5 rounded-md border font-mono text-[10px] uppercase tracking-wider ${badgeStyle}">${esc(item.categoryLabel || (item.category === 'prompt' ? 'Prompt' : item.category === 'skill' ? 'Skill' : 'Guia'))}</span>
+                <span class="px-2 py-0.5 rounded-md border font-mono text-[10px] uppercase tracking-wider ${badgeStyle}">${esc(item.categoryLabel || (item.category === 'prompt' ? 'Prompt' : item.category === 'skill' ? 'Skill' : item.category === 'post' ? 'Post' : 'Guia'))}</span>
                 <span class="font-mono text-[10px] text-white/40">${esc(item.episode)}</span>
                 <span class="font-mono text-[10px] text-orange-400/80">${isOpen ? '▾ aberto' : '▸ ver completo'}</span>
               </div>
@@ -295,10 +299,17 @@ document.addEventListener('DOMContentLoaded', () => {
               <p class="text-xs text-white/55 mt-1 leading-relaxed">${esc(item.summary)}</p>
             </button>
 
-            <button type="button" class="copy-chip shrink-0" data-copy-id="${esc(item.id)}">
-              <i data-lucide="copy" class="w-3.5 h-3.5"></i>
-              <span data-label>Copiar</span>
-            </button>
+            ${
+              item.category === 'post'
+                ? `<a href="${esc(item.igUrl || 'https://www.instagram.com/claude.skill.60')}" target="_blank" rel="noopener noreferrer" class="copy-chip shrink-0" style="text-decoration:none;">
+                    <i data-lucide="instagram" class="w-3.5 h-3.5"></i>
+                    <span>Ver no Instagram</span>
+                  </a>`
+                : `<button type="button" class="copy-chip shrink-0" data-copy-id="${esc(item.id)}">
+                    <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                    <span data-label>Copiar</span>
+                  </button>`
+            }
           </div>
           ${
             isOpen
