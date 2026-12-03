@@ -282,5 +282,168 @@ Para cada dia (Segunda a Domingo), entregue:
 - Ideia central em 2 linhas + CTA.
 
 Tema central da semana: [INFORME O TEMA AQUI]`
+  },
+  {
+    id: 'guia-projeto-com-memoria',
+    category: 'guia',
+    episode: 'EXTRA 11',
+    title: 'Guia: Projeto com Memória',
+    summary: 'Configura um Projeto no Claude que já nasce sabendo quem você é, sem repetir contexto toda hora.',
+    content: `# GUIA: PROJETO COM MEMÓRIA
+Objetivo: Configurar um Projeto no Claude que já nasce sabendo quem você é, o que você faz e como quer que ele responda.
+
+Passos:
+1. Em "Instruções Personalizadas" do Projeto, cole: quem você é, seu público e seu tom de voz (máx. 150 palavras).
+2. Adicione 1 regra de formatação fixa (ex.: "sempre responda em bullet points" ou "nunca use emoji").
+3. Suba até 3 exemplos do seu melhor trabalho no Knowledge do Projeto.
+
+Resultado: toda conversa nova dentro do Projeto já começa alinhada, sem você repetir briefing.`
+  },
+  {
+    id: 'skill-artifact-vira-ferramenta',
+    category: 'skill',
+    episode: 'EXTRA 12',
+    title: 'Skill: Artifact Que Vira Ferramenta',
+    summary: 'Transforma qualquer pedido simples em um Artifact interativo (calculadora, formulário, mini-app), não só texto.',
+    content: `# SKILL: ARTIFACT QUE VIRA FERRAMENTA
+Objetivo: Transformar uma ideia simples em um Artifact funcional, em vez de só uma explicação em texto.
+
+Regras obrigatórias:
+- Peça sempre "crie como Artifact interativo", nunca apenas "explique como fazer".
+- Funciona bem para: calculadora de preço, gerador de frases, checklist interativo, mini-formulário.
+- O Artifact fica salvo e pode ser reaberto e editado depois.
+- Para ajustar, peça "deixe mais bonito" ou "adicione X campo" — ele itera em cima do que já existe.
+
+O que você quer transformar em ferramenta: [DESCREVA AQUI]`
+  },
+  {
+    id: 'skill-prompt-anti-alucinacao',
+    category: 'skill',
+    episode: 'EXTRA 13',
+    title: 'Skill: Prompt Que Não Deixa o Claude Inventar',
+    summary: 'Obriga o Claude a admitir quando não tem certeza, em vez de responder com confiança e chutar.',
+    content: `# SKILL: PROMPT ANTI-CHUTE
+Objetivo: Garantir que o Claude assuma incerteza em vez de inventar uma resposta confiante.
+
+Regras obrigatórias:
+- Inclua sempre: "se você não tiver certeza ou não souber, diga 'não tenho certeza' em vez de chutar".
+- Peça para separar na resposta o que é fato do que é suposição.
+- Para dados atuais (preços, notícias, pessoas em cargos), peça explicitamente "use busca na web antes de responder".
+
+Pergunta ou tarefa: [COLE AQUI]`
+  },
+  {
+    id: 'skill-comparador-tabela',
+    category: 'skill',
+    episode: 'EXTRA 14',
+    title: 'Skill: Comparador de Opções em Tabela',
+    summary: 'Faz o Claude comparar qualquer decisão (produto, plano, ferramenta) em tabela clara, nunca em texto corrido.',
+    content: `# SKILL: COMPARADOR EM TABELA
+Objetivo: Comparar 2 ou mais opções sempre em formato de tabela.
+
+Regras obrigatórias:
+- Peça: "compare em tabela com colunas: critério | opção A | opção B".
+- Limite a no máximo 6 critérios, senão fica ilegível.
+- Peça uma linha final de "recomendação" com o porquê em 1 frase.
+
+Opções a comparar: [DESCREVA AQUI]`
+  },
+  {
+    id: 'skill-revisor-antes-depois',
+    category: 'skill',
+    episode: 'EXTRA 15',
+    title: 'Skill: Claude Como Revisor de Antes-e-Depois',
+    summary: 'Pede ao Claude pra mostrar a mudança lado a lado, não só entregar o texto final pronto.',
+    content: `# SKILL: ANTES-E-DEPOIS
+Objetivo: Revisar um texto mostrando exatamente o que mudou, não só devolver a versão final.
+
+Regras obrigatórias:
+- Peça: "mostre o texto original e o revisado lado a lado, com o que mudou em negrito".
+- Depois peça: "agora explique por que cada mudança melhora o texto".
+- Funciona bem para e-mail, legenda, currículo ou qualquer texto curto.
+
+Texto para revisar: [COLE AQUI]`
+  },
+  {
+    id: 'skill-modo-advogado-do-diabo',
+    category: 'skill',
+    episode: 'EXTRA 16',
+    title: 'Skill: Modo Advogado do Diabo',
+    summary: 'Usa o Claude pra atacar sua própria ideia antes que outra pessoa ataque numa reunião ou pitch.',
+    content: `# SKILL: ADVOGADO DO DIABO
+Objetivo: Encontrar os piores furos de uma ideia antes de apresentá-la a alguém.
+
+Regras obrigatórias:
+- Peça: "aja como um crítico cético, aponte os 3 maiores riscos ou furos desta ideia".
+- Não deixe ele suavizar ou elogiar antes de criticar.
+- No final, peça: "agora me ajude a responder cada um desses pontos".
+
+Ideia ou decisão: [DESCREVA AQUI]`
+  },
+  {
+    id: 'skill-leitor-pdf-recorte',
+    category: 'skill',
+    episode: 'EXTRA 17',
+    title: 'Skill: Claude Lendo PDF Longo Direto',
+    summary: 'Anexa um PDF grande (contrato, processo, relatório) e pede só o recorte específico que interessa.',
+    content: `# SKILL: RECORTE DE PDF LONGO
+Objetivo: Pedir um recorte específico de um PDF anexado, em vez de "resuma tudo".
+
+Regras obrigatórias:
+- Nunca peça só "resuma" — peça algo específico: "liste todas as datas e valores" ou "ache cláusulas sobre multa".
+- Peça pra citar a página ou trecho de onde tirou cada informação.
+- Para documentos muito longos, peça primeiro: "me dê o índice do que o documento cobre".
+
+PDF anexado + o que você precisa saber: [DESCREVA AQUI]`
+  },
+  {
+    id: 'skill-segunda-opiniao-preco',
+    category: 'skill',
+    episode: 'EXTRA 18',
+    title: 'Skill: Claude Como Segunda Opinião de Preço',
+    summary: 'Ajuda a montar um raciocínio de precificação com critérios, em vez de dar um número do nada.',
+    content: `# SKILL: SEGUNDA OPINIÃO DE PREÇO
+Objetivo: Construir o raciocínio de um preço, não só receber um número isolado.
+
+Regras obrigatórias:
+- Peça pra listar os critérios antes do número: custo, tempo, mercado, valor percebido.
+- Nunca aceite um preço sem o raciocínio — peça "mostre a conta, não só o resultado".
+- Peça uma faixa (mínimo-máximo), nunca um número fechado isolado.
+
+O que você precisa precificar: [DESCREVA AQUI]`
+  },
+  {
+    id: 'skill-caixa-entrada-mental',
+    category: 'skill',
+    episode: 'EXTRA 19',
+    title: 'Skill: Claude Organizando Sua Caixa de Entrada Mental',
+    summary: 'Transforma uma lista de pensamentos soltos (voz ou texto) em tarefas organizadas por prioridade.',
+    content: `# SKILL: CAIXA DE ENTRADA MENTAL
+Objetivo: Transformar pensamentos despejados sem ordem em tarefas priorizadas.
+
+Regras obrigatórias:
+- Formato fixo: tarefa | urgência (hoje/semana/mês) | tempo estimado.
+- Separe "tarefa real" de "preocupação que não vira ação".
+- No final, peça: "quais 3 dessas eu deveria fazer primeiro e por quê".
+
+Dica 60s: funciona ditando por áudio e colando a transcrição crua.
+
+Pensamentos soltos: [COLE AQUI]`
+  },
+  {
+    id: 'skill-reexplicando-pro-seu-nivel',
+    category: 'skill',
+    episode: 'EXTRA 20',
+    title: 'Skill: Claude Re-explicando Pro Seu Nível',
+    summary: 'Pede a mesma explicação em 3 níveis de profundidade, pra entender de verdade em vez de fingir que entendeu.',
+    content: `# SKILL: RE-EXPLICAR POR NÍVEL
+Objetivo: Garantir entendimento real de um assunto, não só passar os olhos.
+
+Regras obrigatórias:
+- Peça: "explique isso 3 vezes: pra uma criança de 10 anos, pra um adulto leigo, e pra um especialista".
+- Cada nível deve usar analogias diferentes, não repetir a mesma frase com menos palavras.
+- Depois das 3 explicações, peça: "agora me faça uma pergunta pra eu testar se entendi".
+
+Assunto: [DESCREVA AQUI]`
   }
 ];
