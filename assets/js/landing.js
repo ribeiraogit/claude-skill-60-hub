@@ -441,4 +441,19 @@ document.addEventListener('DOMContentLoaded', () => {
   if (window.lucide && typeof window.lucide.createIcons === 'function') {
     window.lucide.createIcons();
   }
+
+  // Deep-link: ?item=<id> (ou ?post=<id>) abre o Hub já na aba certa, com o card aberto.
+  // Usado pela resposta automática do Instagram (comentário "Claude" -> link direto pro card).
+  const deepLinkId = new URLSearchParams(window.location.search).get('item') || new URLSearchParams(window.location.search).get('post');
+  if (deepLinkId) {
+    const target = resources.find((r) => r.id === deepLinkId);
+    if (target) {
+      openResourceId = target.id;
+      openHub(target.category);
+      requestAnimationFrame(() => {
+        const card = listEl?.querySelector(`[data-toggle="${CSS.escape(target.id)}"]`)?.closest('article');
+        card?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    }
+  }
 });
