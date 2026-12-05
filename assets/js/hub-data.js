@@ -666,5 +666,15 @@ Assunto: [DESCREVA AQUI]`
     summary: 'Pare de usar o Claude como buscador: estratégia de conteúdo, visibilidade para IA, identidade da marca, integrações e campanhas.',
     content: 'Você ainda usa o Claude como se fosse um buscador? Esses sete recursos mudam isso.\n\nEstude o que já funciona no seu nicho, organize seu conteúdo para ser encontrado por IAs, salve suas cores e tom de voz, conecte o Claude às ferramentas que você usa e teste sua estratégia como um painel de especialistas antes de gastar em campanhas.',
     igUrl: 'https://www.instagram.com/reel/Dgfxax2Rf6v/'
+  },
+  {
+    id: 'post-claude-conecta-seus-apps',
+    category: 'post',
+    categoryLabel: 'Post',
+    episode: 'POST 10',
+    title: 'Post: Claude Conecta com Seus Apps',
+    summary: 'Chega de copiar e colar entre abas: o Claude lê e escreve direto no Gmail, Google Drive e outras ferramentas que você já usa.',
+    content: 'Você sabia que o Claude pode trabalhar direto dentro dos seus aplicativos?\n\nNormalmente você copia e cola informação de um app pro outro, e isso cansa e faz perder o contexto. Agora ele conecta direto com Gmail, Drive e outras ferramentas que você já usa: lê o que precisa e já devolve pronto, sem exportar, sem colar, sem trocar de aba.',
+    igUrl: 'https://www.instagram.com/reel/Dgjx74LO9QD/'
   }
 ];
